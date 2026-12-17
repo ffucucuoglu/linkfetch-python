@@ -1,9 +1,9 @@
-# linkfetch
+# linkfetch-sdk
 
-Python client for the [LinkFetch](https://linkfetch.io/data?utm_source=pypi&utm_medium=package&utm_campaign=linkfetch-python) API. Search LinkedIn jobs and companies, with salaries and full descriptions. No LinkedIn account, no browser, no dependencies.
+Python client for the [LinkFetch](https://linkfetch.io/data?utm_source=pypi&utm_medium=package&utm_campaign=linkfetch-sdk-python) API. Search LinkedIn jobs and companies, with salaries and full descriptions. No LinkedIn account, no browser, no dependencies.
 
 ```bash
-pip install linkfetch
+pip install linkfetch-sdk
 ```
 
 ```python
@@ -18,7 +18,7 @@ for job in jobs["data"]:
 print(lf.credits_remaining)
 ```
 
-[Create a free API key](https://linkfetch.io/signup?utm_source=pypi&utm_medium=package&utm_campaign=linkfetch-python): 500 credits, no card. A search costs 1 credit whether it returns one row or fifty.
+[Create a free API key](https://linkfetch.io/signup?utm_source=pypi&utm_medium=package&utm_campaign=linkfetch-sdk-python): 500 credits, no card. A search costs 1 credit whether it returns one row or fifty.
 
 ## Into pandas
 
@@ -54,7 +54,7 @@ Failed requests raise `LinkFetchError` with `status` and `code`. 401 means a bad
 
 ## Related
 
-- [linkfetch-sdk](https://www.npmjs.com/package/linkfetch-sdk) for TypeScript and Node.js
+- [linkfetch-sdk on npm](https://www.npmjs.com/package/linkfetch-sdk) for TypeScript and Node.js
 - [linkfetch-mcp](https://www.npmjs.com/package/linkfetch-mcp) for Claude, Cursor and other AI agents
 
 MIT licence. Not affiliated with LinkedIn.

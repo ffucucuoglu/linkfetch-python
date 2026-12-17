@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "linkfetch"
+name = "linkfetch-sdk"
 version = "0.1.0"
 description = "Python client for the LinkFetch API: search LinkedIn jobs and companies, with salaries and full descriptions. No LinkedIn account needed."
 readme = "README.md"
@@ -22,7 +22,10 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://linkfetch.io/data?utm_source=pypi&utm_medium=package&utm_campaign=linkfetch-python"
+Homepage = "https://linkfetch.io/data?utm_source=pypi&utm_medium=package&utm_campaign=linkfetch-sdk-python"
 Repository = "https://github.com/ffucucuoglu/linkfetch-python"
 "API reference" = "https://linkfetch.io/openapi.json"
 "Free dataset" = "https://www.kaggle.com/datasets/fuatfc/linkedin-job-postings-2026-41-countries"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/linkfetch"]
